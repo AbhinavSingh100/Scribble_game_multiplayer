@@ -18,7 +18,7 @@ const Scoreboard = () => {
     const sortedPlayers = [...players].sort((a, b) => b.score - a.score);
 
   return (
-    <div className="w-full p-4 border rounded-lg shadow-md bg-gray-50">
+    <div className="w-[80%] h-full p-4 border rounded-lg shadow-md bg-gray-50">
         <h2 className="text-2xl font-bold mb-4 text-center">Score</h2>
         <ul className="space-y-2">
             {sortedPlayers.map((player, index) => (

@@ -37,7 +37,7 @@ const Chat = () => {
     };
 
   return (
-    <div className="w-80 h-96 flex flex-col p-4 border rounded-lg shadow-md bg-gray-50">
+    <div className="w-full h-full flex flex-col p-4 border rounded-lg shadow-md bg-gray-50">
         <h2 className="text-2xl font-bold mb-4 text-center">Chat</h2>
         <div ref={chatBodyRef} className="flex-grow overflow-y-auto mb-4 space-y-2 pr-2">
             {messages.map((msg, index) => (
